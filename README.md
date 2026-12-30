@@ -23,3 +23,7 @@ In Settings, tap Share This Book and send the invitation. Each person needs an i
 Diet filters and substitutions can miss something. Always read the ingredients and labels yourself.
 
 [Privacy](privacy.md)
+
+## Questions
+
+[tofu.dance32@icloud.com](mailto:tofu.dance32@icloud.com)

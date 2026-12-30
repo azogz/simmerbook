@@ -39,3 +39,7 @@ A deleted recipe also disappears from iCloud, and from the shared book. Deleting
 Recipes belong to the people who wrote them. The app keeps a copy for you and your family, with a link to where it came from.
 
 December 30, 2026
+
+## Questions
+
+[tofu.dance32@icloud.com](mailto:tofu.dance32@icloud.com)

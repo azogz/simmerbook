@@ -39,3 +39,7 @@ Une recette supprimée disparaît aussi d'iCloud et du livre partagé. Supprimer
 Les recettes appartiennent à celles et ceux qui les ont écrites. L'app en garde une copie pour vous et votre famille, avec un lien vers leur source.
 
 30 décembre 2026
+
+## Questions
+
+[tofu.dance32@icloud.com](mailto:tofu.dance32@icloud.com)

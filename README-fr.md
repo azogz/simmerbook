@@ -23,3 +23,7 @@ Dans les réglages, touchez « Partager ce livre » et envoyez l’invitation. C
 Les filtres de régime et les substituts peuvent manquer quelque chose. Lisez toujours les ingrédients et les étiquettes vous-même.
 
 [Confidentialité](privacy-fr.md)
+
+## Questions
+
+[tofu.dance32@icloud.com](mailto:tofu.dance32@icloud.com)
